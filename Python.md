@@ -1,6 +1,6 @@
 **Python** es un lenguaje de programación multiparadigma. Esto significa que más que forzar a los programadores a adoptar un estilo particular de programación, permite varios estilos: **programación orientada a objetos**, **programación imperativa** y **programación funcional**. Otros paradigmas están soportados mediante el uso de extensiones.
 
-**Python **usa tipado dinámico y conteo de referencias para la administración de memoria.
+**Python** usa tipado dinámico y conteo de referencias para la administración de memoria.
 
 Una característica importante de **Python **es la resolución dinámica de nombres; es decir, lo que enlaza un método y un nombre de variable durante la ejecución del programa (también llamado enlace dinámico de métodos).
 
