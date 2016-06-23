@@ -1,1 +1,1 @@
-Python: Lenguaje Multiplataforma "Codigo Legible"
+Python: Simple es mejor que complejo.
