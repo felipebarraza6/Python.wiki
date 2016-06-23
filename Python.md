@@ -6,4 +6,4 @@ Una característica importante de **Python **es la resolución dinámica de nomb
 
 Otro objetivo del diseño del lenguaje es la facilidad de extensión. Se pueden escribir nuevos módulos fácilmente en **C** o **C++**. **Python **puede incluirse en aplicaciones que necesitan una interfaz programable.
 
-Aunque la programación en **Python **podría considerarse en algunas situaciones hostil a la programación funcional tradicional del Lisp, existen bastantes analogías entre **Python **y los lenguajes minimalistas de la familia Lisp como puede ser Scheme.
+Aunque la programación en **Python** podría considerarse en algunas situaciones hostil a la programación funcional tradicional del Lisp, existen bastantes analogías entre **Python** y los lenguajes minimalistas de la familia Lisp como puede ser Scheme.
