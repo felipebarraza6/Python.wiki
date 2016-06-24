@@ -28,7 +28,10 @@ _compilador para ser ejecutados sino de un intérprete. Un intérprete, actúa d
 _casi idéntica a un compilador, con la salvedad de que ejecuta el programa_
 _directamente, sin necesidad de generar previamente un ejecutable. Ejemplo de_
 _lenguajes de programación interpretado son Python, PHP, Ruby, Lisp, entre otros._
-_Tipado dinámico: un lenguaje de tipado dinámico es aquel cuyas variables, no_
+
+***
+
+**Tipado dinámico:** _un lenguaje de tipado dinámico es aquel cuyas variables, no_
 _requieren ser definidas asignando su tipo de datos, sino que éste, se auto-asigna en_
 _tiempo de ejecución, según el valor declarado._
 
