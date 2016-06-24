@@ -13,7 +13,10 @@ _órdenes e instrucciones precisas, que deben ser llevadas a cabo por una_
 _computadora. El mismo puede utilizarse para crear programas que controlen el_
 _comportamiento físico o lógico de un ordenador. Está compuesto por una serie de_
 _símbolos, reglas sintácticas y semánticas que definen la estructura del lenguaje._
-_Lenguajes de alto nivel: son aquellos cuya característica principal, consiste en una_
+
+***
+
+**Lenguajes de alto nivel:** _son aquellos cuya característica principal, consiste en una_
 _estructura sintáctica y semántica legible, acorde a las capacidades cognitivas_
 _humanas. A diferencia de los lenguajes de bajo nivel, son independientes de la_
 _arquitectura del hardware, motivo por el cual, asumen mayor portabilidad._
