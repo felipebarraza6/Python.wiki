@@ -23,7 +23,7 @@ _arquitectura del hardware, motivo por el cual, asumen mayor portabilidad._
 
 ***
 
-**Lenguajes interpretados:**_ a diferencia de los compilados, no requieren de un_
+**Lenguajes interpretados:** _a diferencia de los compilados, no requieren de un_
 _compilador para ser ejecutados sino de un intérprete. Un intérprete, actúa de manera_
 _casi idéntica a un compilador, con la salvedad de que ejecuta el programa_
 _directamente, sin necesidad de generar previamente un ejecutable. Ejemplo de_
