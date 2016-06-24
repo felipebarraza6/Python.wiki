@@ -41,7 +41,8 @@ _tiempo de ejecución, según el valor declarado._
 _Operativos como GNU/Linux, Windows, Mac OS, Solaris, entre otros._
 _Multiparadigma: acepta diferentes paradigmas (técnicas) de programación, tales_
 _como la orientación a objetos, aspectos, la programación imperativa y funcional._
-_Código fuente: es un conjunto de instrucciones y órdenes lógicas, compuestos de_
+
+**Código fuente:** _es un conjunto de instrucciones y órdenes lógicas, compuestos de_
 _algoritmos que se encuentran escritos en un determinado lenguaje de programación,_
 _las cuales deben ser interpretadas o compiladas, para permitir la ejecución del_
 _programa informático._
