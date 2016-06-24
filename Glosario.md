@@ -39,8 +39,13 @@ _tiempo de ejecución, según el valor declarado._
 
 **Multiplataforma:** _significa que puede ser interpretado en diversos Sistemas_
 _Operativos como GNU/Linux, Windows, Mac OS, Solaris, entre otros._
-_Multiparadigma: acepta diferentes paradigmas (técnicas) de programación, tales_
+
+***
+
+**Multiparadigma:** _acepta diferentes paradigmas (técnicas) de programación, tales_
 _como la orientación a objetos, aspectos, la programación imperativa y funcional._
+
+***
 
 **Código fuente:** _es un conjunto de instrucciones y órdenes lógicas, compuestos de_
 _algoritmos que se encuentran escritos en un determinado lenguaje de programación,_
